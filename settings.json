@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "MGLserver.aternos.me:15698",
+    "port": 15698,
     "version": "",
     "try-creative": false
   },
